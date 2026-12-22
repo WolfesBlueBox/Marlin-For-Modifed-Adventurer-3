@@ -1,22 +1,51 @@
 
-configs for your modified adventurer 3 with BTT SKR 3 v3 mini mainboard.
+configs for your modified adventurer 3 pro with BTT SKR 3 v3 mini mainboard.
 
-**These configs are in very much a "Prototype" state and are actively being worked on.** I would advise again using in thier current form.
-- This is intended for the Flashforge Adventurer 3 machine, but have / will have only been tested with pro version at this time.
-- In addition, **this requires some hardware modification**
+**These configs are in very much a "Prototype" state and are actively being worked on.** Anything used from here is used at your own risk.
+This is intended for the Flashforge Adventurer 3 machine with a BTT SKR 3 V3 Mini Mainboard.
 
-short summary:
-- update flashforge adventurer 3 to be more open source
-- have the expected features of a modern 2025ish machine. (speed, probe, sensorless homing etc) apart from a touchscreen.
-- using mainboard = Btt Skr 3 v3 mini
-- Docs still to be updated.
-- configs unfinished. use anything here at your own risk.
-- hardware in progress.
-- use as many original parts / common spare parts.
-- big thankyou to the 3d printing discord and other supporters (you know who you are), as well as the marlin team for making marlin.
-- add an easier starting point for people who would like marlin.
+It may also work with the ADV 3 lite, bresser rex, monoprice voxel, but has not been tested.
 
-You will need a copy of April 2026 bugfix and auto build marlin to compile.
+Current Features: (DEC 2026)
+base marlin config includes:
+- manual bed leveling
+- sensorless homing for x and y, original endstop for z
+- functioning fans 
+- extruder (esteps confirmed as correct) 
+- Sensorless homing for x and y, 
+- Play music with m300 (midi to m300)
+- custom boot screen
+Tested Build Compile With December 2026 Bugfix 2.1.x, Visual Studio Code (IDE), Marlin auto builder. Build with xFer enviroment.
+Enable, Disable and test features, using gcodes through either octoprint terminal or pronterface via terminal.
+
+Current Hardware:
+- original extruder, bed, etc.
+- Downdraft Toolhead (4010) https://github.com/VoronDesign/voron-downdraft
+- modified pug mount for strain relief.
+- (xol mounting pattern) adapters likely to be uploaded here: https://www.thingiverse.com/thing:7346568
+- TZ V6 (currently needs a 1.8mm spacer to run the v6 nozzle with downdraft)
+- BTT SKR 3 V3 mini
+- Original CR10 Screen (same as ender 3 2018)
+- Original delta, 150 24v power supply.
+- self closing wrap for car wire harnesses.
+
+Future:
+- klicky with Servo (WIP) https://www.thingiverse.com/thing:7356880
+- filament sensor (enabled in the firmware but off by default)
+- heated bed, maybe with breakout board.
+- toolhead board / direct drive?
+- sd card extender to where the usb port was.
+- maybe input shaping.
+- more speed.
+- LED's / neopixels.
+- better strain relief.
+- Orcaslicer config.
+- mount for logitech c270 through existing hole. (Pro version)
+- Parts remodelled in CAD, everything is very rough atm, as a wip.
+- compiled config alongside these. (with various stages)
+- motor tuning.
+- Build guide / preflight cheklist (no promises)
+
 
 ### Development Branches
 
@@ -24,4 +53,23 @@ Version|File Tree|Download|Notes
 ---|---|---|---
 bugfix-2.1.x|([Browse](//github.com/MarlinFirmware/Configurations/tree/bugfix-2.1.x))|([Download ZIP](//github.com/MarlinFirmware/Configurations/archive/bugfix-2.1.x.zip))|Contains unpublished features under development.
 
-**Looking for something more finished?** or something that reuses as much original parts as humanely possible? **Check out the klipperventurer project instead.**
+**Looking for something more finished?** or something that reuses as much original parts as humanely possible? **Check out the klipperventurer project instead.** (big thanks also to the devs and other community members over there too. very friendly and super helpful.) -> here : https://gitlab.com/synthread/proj/Klippventurer
+
+List of cool mods by various people (that do not require firmware upgrade)
+- X belt tensioner. 15mm m3 Bolt and a nut. https://www.thingiverse.com/thing:2137762
+- Tush Ft spool holder for larger spools https://www.thingiverse.com/thing:3809048
+- for more airflow, larger feet https://www.thingiverse.com/thing:7169748 as most of the noise come from the chamber fan (up the top) and the electronics fan (underneath)
+- jig for soldering neopixels https://www.printables.com/model/600437-magnetic-neopixel-soldering-jig|
+- Original Hotend Mount. https://www.thingiverse.com/thing:4865802 the original pushfitting is tightly glue into it.
+
+
+List of Cool Mods by various people (needs a different firmware)
+- Probe, Revo Nozzle, Printhead, Mainboard Mount, Screen Faceplate, more complex breakout board https://www.printables.com/model/437968-flashforge-adventurer-3-klipper-revo-6-abl-btt-skr
+- (working with klipper) https://makerworld.com/en/models/1788455-adv3-display-to-cyd-adapter#profileId-1905846
+
+more to be added as project progresses further
+
+Notes:
+- Dragon Burner can reuse the original Adv3 hotend fan.
+- Original breakout board may work with modification for JST-XH connectors
+- x/ y and z axis use brass bushings, 6mm ID.
