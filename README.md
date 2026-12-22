@@ -56,11 +56,12 @@ Future:
 - Build guide / preflight cheklist (no promises)
 
 List of cool mods by various people (that do not require firmware upgrade)
-- X belt tensioner. 15mm m3 Bolt and a nut. https://www.thingiverse.com/thing:2137762
+- X belt tensioner (hotend). 15mm m3 Bolt and a nut. https://www.thingiverse.com/thing:2137762
 - Tush Ft spool holder for larger spools https://www.thingiverse.com/thing:3809048
 - for more airflow, larger feet https://www.thingiverse.com/thing:7169748 as most of the noise come from the chamber fan (up the top) and the electronics fan (underneath)
 - jig for soldering neopixels https://www.printables.com/model/600437-magnetic-neopixel-soldering-jig|
 - Original Hotend Mount. https://www.thingiverse.com/thing:4865802 the original pushfitting is tightly glue into it.
+- Y Belt tensioner (bed) https://www.printables.com/model/1515655-flashforge-adventurer-3-y-axis-bed-idler-tensioner
 
 
 List of Cool Mods by various people (needs a different firmware)
