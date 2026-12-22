@@ -1,5 +1,5 @@
 
-configs for your modified adventurer 3 pro with BTT SKR 3 v3 mini mainboard.
+**Marlin configs for your modified adventurer 3 pro with BTT SKR 3 v3 mini mainboard.**
 
 **These configs are in very much a "Prototype" state and are actively being worked on.** Anything used from here is used at your own risk.
 This is intended for the Flashforge Adventurer 3 machine with a BTT SKR 3 V3 Mini Mainboard.
