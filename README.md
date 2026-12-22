@@ -18,6 +18,15 @@ base marlin config includes:
 Tested Build Compile With December 2026 Bugfix 2.1.x, Visual Studio Code (IDE), Marlin auto builder. Build with xFer enviroment.
 Enable, Disable and test features, using gcodes through either octoprint terminal or pronterface via terminal.
 
+### Development Branches
+
+Version|File Tree|Download|Notes
+---|---|---|---
+bugfix-2.1.x|([Browse](//github.com/MarlinFirmware/Configurations/tree/bugfix-2.1.x))|([Download ZIP](//github.com/MarlinFirmware/Configurations/archive/bugfix-2.1.x.zip))|Contains unpublished features under development.
+
+**Looking for something more finished?** or something that reuses as much original parts as humanely possible? **Check out the klipperventurer project instead.** (big thanks also to the devs and other community members over there too. very friendly and super helpful.) -> here : https://gitlab.com/synthread/proj/Klippventurer
+
+
 Current Hardware:
 - original extruder, bed, etc.
 - Downdraft Toolhead (4010) https://github.com/VoronDesign/voron-downdraft
@@ -45,15 +54,6 @@ Future:
 - compiled config alongside these. (with various stages)
 - motor tuning.
 - Build guide / preflight cheklist (no promises)
-
-
-### Development Branches
-
-Version|File Tree|Download|Notes
----|---|---|---
-bugfix-2.1.x|([Browse](//github.com/MarlinFirmware/Configurations/tree/bugfix-2.1.x))|([Download ZIP](//github.com/MarlinFirmware/Configurations/archive/bugfix-2.1.x.zip))|Contains unpublished features under development.
-
-**Looking for something more finished?** or something that reuses as much original parts as humanely possible? **Check out the klipperventurer project instead.** (big thanks also to the devs and other community members over there too. very friendly and super helpful.) -> here : https://gitlab.com/synthread/proj/Klippventurer
 
 List of cool mods by various people (that do not require firmware upgrade)
 - X belt tensioner. 15mm m3 Bolt and a nut. https://www.thingiverse.com/thing:2137762
