@@ -53,7 +53,7 @@ Future:
 - Parts remodelled in CAD, everything is very rough atm, as a wip.
 - compiled config alongside these. (with various stages)
 - motor tuning.
-- Build guide / preflight cheklist (no promises)
+- Build guide / preflight checklist (no promises)
 
 List of cool mods by various people (that do not require firmware upgrade)
 - X belt tensioner (hotend). 15mm m3 Bolt and a nut. https://www.thingiverse.com/thing:2137762
@@ -62,13 +62,14 @@ List of cool mods by various people (that do not require firmware upgrade)
 - jig for soldering neopixels https://www.printables.com/model/600437-magnetic-neopixel-soldering-jig|
 - Original Hotend Mount. https://www.thingiverse.com/thing:4865802 the original pushfitting is tightly glue into it.
 - Y Belt tensioner (bed) https://www.printables.com/model/1515655-flashforge-adventurer-3-y-axis-bed-idler-tensioner
+- for cable management with carbody doublesided tape: https://www.printables.com/model/359285-klamma-locking-cable-clip
 
 
 List of Cool Mods by various people (needs a different firmware)
 - Probe, Revo Nozzle, Printhead, Mainboard Mount, Screen Faceplate, more complex breakout board https://www.printables.com/model/437968-flashforge-adventurer-3-klipper-revo-6-abl-btt-skr
-- (working with klipper) https://makerworld.com/en/models/1788455-adv3-display-to-cyd-adapter#profileId-1905846
+- (working with klipper), touchscreen mount. https://makerworld.com/en/models/1788455-adv3-display-to-cyd-adapter#profileId-1905846
 
-more to be added as project progresses further
+more to be added as project progresses further....
 
 Notes:
 - Dragon Burner can reuse the original Adv3 hotend fan.
