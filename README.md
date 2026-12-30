@@ -5,21 +5,23 @@
 This is intended for the Flashforge Adventurer 3 machine with a BTT SKR 3 V3 Mini Mainboard.
 
 It may also work with the ADV 3 lite, bresser rex, monoprice voxel, but has not been tested.
+There will be multiple folders, please check your hardware to the right config before flashing.
 
-Current Features: (DEC 2026)
 WB_SBE_DEC2026
+Current Features: (DEC 2026)
 base marlin config includes:
 - manual bed leveling
 - sensorless homing for x and y, original endstop for z
 - functioning fans 
 - Stock bowden extruder (esteps confirmed as correct) 
-- Sensorless homing for x and y, 
+- Sensorless homing for x and y
 - Play music with m300 (midi to m300)
 - custom boot screen + machine name, editable.
 Tested Build Compile With December 2026 Bugfix 2.1.x (links below), Visual Studio Code (IDE), Marlin auto builder. Build with xFer environment.
 Enable, Disable and test features, using gcodes through either octoprint terminal or pronterface via terminal.
 
 When tested, this configuration printed stably for about 20 mins before "clogging". BMG Clone Extruder may function better, as it's adjustable.
+TAKE CARE OF CLEARANCE for homing z, and the edges of your bed on the downdraft toolhead. collision areas still need to be set.
 
 Current Hardware:
 - original extruder, bed, etc.
@@ -53,7 +55,7 @@ Current Hardware:
 - self closing wrap for car wire harnesses + zipties (reusable)
 
 Future:
-- klicky with Servo (WIP) https://www.thingiverse.com/thing:7356880
+- klicky with Servo (WIP) https://www.thingiverse.com/thing:7356880 (or another probe)
 - filament sensor (enabled in the firmware but off by default)
 - heated bed, maybe with breakout board.
 - toolhead board / direct drive?
@@ -77,6 +79,7 @@ List of cool mods by various people (that do not require firmware upgrade)
 - Original Hotend Mount. https://www.thingiverse.com/thing:4865802 the original pushfitting is tightly glue into it.
 - Y Belt tensioner (bed) https://www.printables.com/model/1515655-flashforge-adventurer-3-y-axis-bed-idler-tensioner
 - for cable management with carbody doublesided tape: https://www.printables.com/model/359285-klamma-locking-cable-clip
+- Modified bar for downdraft strain relief: 
 
 
 List of Cool Mods by various people (needs a different firmware)
