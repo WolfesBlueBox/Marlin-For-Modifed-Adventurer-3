@@ -7,16 +7,30 @@ This is intended for the Flashforge Adventurer 3 machine with a BTT SKR 3 V3 Min
 It may also work with the ADV 3 lite, bresser rex, monoprice voxel, but has not been tested.
 
 Current Features: (DEC 2026)
+WB_SBE_DEC2026
 base marlin config includes:
 - manual bed leveling
 - sensorless homing for x and y, original endstop for z
 - functioning fans 
-- extruder (esteps confirmed as correct) 
+- Stock bowden extruder (esteps confirmed as correct) 
 - Sensorless homing for x and y, 
 - Play music with m300 (midi to m300)
-- custom boot screen
-Tested Build Compile With December 2026 Bugfix 2.1.x, Visual Studio Code (IDE), Marlin auto builder. Build with xFer enviroment.
+- custom boot screen + machine name, editable.
+Tested Build Compile With December 2026 Bugfix 2.1.x (links below), Visual Studio Code (IDE), Marlin auto builder. Build with xFer environment.
 Enable, Disable and test features, using gcodes through either octoprint terminal or pronterface via terminal.
+
+When tested, this configuration printed stably for about 20 mins before "clogging". BMG Clone Extruder may function better, as it's adjustable.
+
+Current Hardware:
+- original extruder, bed, etc.
+- Downdraft Toolhead (4010) https://github.com/VoronDesign/voron-downdraft
+- modified pug mount for strain relief.
+- (xol mounting pattern) adapters likely to be uploaded here: https://www.thingiverse.com/thing:7346568
+- TZ V6 (currently needs a 1.8mm spacer to run the v6 nozzle with downdraft) 104NT-4-R025H42G thermistor.
+- BTT SKR 3 V3 mini
+- Original CR10 Screen (same as ender 3 2018)
+- Original delta, 150 24v power supply.
+- self closing wrap for car wire harnesses.
 
 ### Development Branches
 
@@ -36,7 +50,7 @@ Current Hardware:
 - BTT SKR 3 V3 mini
 - Original CR10 Screen (same as ender 3 2018)
 - Original delta, 150 24v power supply.
-- self closing wrap for car wire harnesses.
+- self closing wrap for car wire harnesses + zipties (reusable)
 
 Future:
 - klicky with Servo (WIP) https://www.thingiverse.com/thing:7356880
